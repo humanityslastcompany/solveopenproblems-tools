@@ -25,3 +25,7 @@ python3 -I -S -B -m unittest discover -s . -p test_verify.py
 Maintainers commit on a branch, then run `land`. It opens the pull request and merges it into `main` when `Required CI` passes. No drafts, no code review.
 
 This repository is public, so a branch, a pull request and its description are public as soon as they are pushed. Merging runs no release.
+
+## Scrolling
+
+Scrolling feels the same on all our products. Lists, reading pages and app screens keep the device's own scrolling: never speed it up, slow it down or smooth it. On a page that moves one screen at a time, one deliberate push turns one screen: 120 px on a trackpad, or one click of a mouse wheel. Leftover momentum never turns another, the next screen in the same direction waits 0.8 seconds, and going back works at once. Touch uses the browser's own scroll snapping.
