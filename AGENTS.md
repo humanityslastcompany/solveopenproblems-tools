@@ -22,7 +22,7 @@ python3 -I -S -B -m unittest discover -s . -p test_verify.py
 
 ## How changes land
 
-Maintainers commit on a branch, then run `land`. It opens the pull request and merges it into `main` when `Required CI` passes. No drafts, no code review.
+Maintainers commit on a branch, then run `land`. It opens the pull request and merges it into `main` when `Required CI` passes. No drafts. `land` waits briefly for our code review; if it stops on a finding, fix it or reply `/dismiss <evidence>` in its thread, then run `land` again.
 
 This repository is public, so a branch, a pull request and its description are public as soon as they are pushed. Merging runs no release.
 
